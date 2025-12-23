@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Question 💖</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+body{min-height:100vh;background:radial-gradient(circle at top,#2b0b0b,#000);display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff;}
+.card{max-width:420px;padding:42px 30px;border-radius:26px;background:rgba(255,255,255,0.08);backdrop-filter:blur(18px);box-shadow:0 0 30px rgba(255,120,150,0.5),0 0 80px rgba(255,120,150,0.25);text-align:center;animation:fadeIn 1.5s ease;}
+@keyframes fadeIn{from{opacity:0;transform:scale(0.95);}to{opacity:1;transform:scale(1);}}
+h1{font-size:2rem;margin-bottom:16px;}
+p{font-size:1.1rem;line-height:1.7;margin-bottom:30px;opacity:0.9;}
+.buttons{display:flex;gap:18px;justify-content:center;}
+button{padding:14px 34px;border-radius:40px;border:none;font-size:16px;cursor:pointer;transition:0.3s;}
+.yes{background:#ff8fa3;color:#2b0b0b;}
+.no{background:transparent;border:1px solid rgba(255,255,255,0.4);color:#fff;}
+button:hover{transform:scale(1.08);}
+.heart{position:fixed;bottom:-20px;font-size:20px;animation:floatUp 6s linear infinite;}
+@keyframes floatUp{from{transform:translateY(0);opacity:1;}to{transform:translateY(-100vh);opacity:0;}}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Rudrika… 💖</h1>
+  <p>I don’t promise perfection. But I promise honesty, effort, laughter, and choosing you — every day.</p>
+  <h1>Will you be mine?</h1>
+  <div class="buttons">
+    <button class="yes" onclick="location.href='confession.html'">Yes 🤍</button>
+    <button class="no" onclick="location.href='confession.html'">Still Yes 💕</button>
+  </div>
+</div>
+<script>
+setInterval(()=>{const h=document.createElement("div");h.className="heart";h.textContent="💖";h.style.left=Math.random()*100+"vw";document.body.appendChild(h);setTimeout(()=>h.remove(),6000);},900);
+</script>
+<script src="music.js"></script>
+</body>
+</html>

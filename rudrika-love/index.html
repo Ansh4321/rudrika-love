@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Love 💖</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", sans-serif; }
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(255,180,180,0.6), transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(255,120,150,0.6), transparent 40%),
+    linear-gradient(180deg, #f6b8b8, #f88d8d, #db8b8b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+body::before, body::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(255,160,180,0.25);
+  filter: blur(80px);
+  animation: float 10s infinite alternate ease-in-out;
+}
+
+body::after { top: 60%; left: 60%; }
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-60px); }
+}
+
+.card {
+  background: #7b2323;
+  max-width: 430px;
+  padding: 38px 26px;
+  border-radius: 22px;
+  text-align: center;
+  color: #fff;
+  box-shadow:
+    0 0 15px rgba(255,200,200,0.4),
+    0 0 40px rgba(255,120,150,0.6);
+  animation: fadeIn 1.5s ease;
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+h1 { font-size: 24px; margin-bottom: 16px; color: #f5dcdc; }
+
+p { font-size: 15.5px; line-height: 1.7; text-align: left; }
+
+button {
+  margin-top: 26px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  background: #f3b5b5;
+  color: #7b2323;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover { background: #ffd6d6; transform: scale(1.05); }
+</style>
+</head>
+
+<body>
+<div class="card">
+  <h1>RUDRIKA, MY LOVE</h1>
+  <p>
+    Rudrika, loving you feels easy in a way that’s hard to explain.
+    You bring calm where there’s noise and warmth where there’s doubt.
+    The way you care, the way you notice the little things, and the way you stay
+    it all matters more than you know.
+    With you, life feels softer, steadier, and more real.
+    I’m grateful for you, for us, and for every quiet moment we share 🤍✨
+  </p>
+
+  <button onclick="location.href='memories.html'">Continue 💕</button>
+</div>
+
+<!-- Music script -->
+<script src="music.js"></script>
+</body>
+</html>

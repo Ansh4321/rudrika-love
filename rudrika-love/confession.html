@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From My Heart 💌</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+body{min-height:100vh;background:radial-gradient(circle at 20% 20%, rgba(255,160,180,0.35), transparent 40%),radial-gradient(circle at 80% 80%, rgba(255,120,150,0.35), transparent 40%),#0a0a0a;display:flex;align-items:center;justify-content:center;color:#fff;}
+.card{max-width:440px;padding:46px 34px;border-radius:30px;background:rgba(255,255,255,0.07);backdrop-filter:blur(18px);box-shadow:0 0 40px rgba(255,120,150,0.45),0 0 100px rgba(255,120,150,0.2);animation:fadeUp 1.6s ease;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+h1{font-size:1.9rem;margin-bottom:22px;text-align:center;}
+p{font-size:1.05rem;line-height:1.8;opacity:0.95;}
+.signature{margin-top:30px;text-align:right;font-style:italic;opacity:0.8;}
+.heart{position:fixed;bottom:-20px;font-size:24px;cursor:pointer;}
+#easter{position:fixed;top:10px;left:50%;transform:translateX(-50%);color:#ff9eb2;font-size:1.6rem;display:none;}
+</style>
+</head>
+<body>
+<div class="card" id="card">
+  <h1>Just one last thing… 💌</h1>
+  <p>I didn’t create this to impress you. I made it because sometimes words feel safer when they’re written slowly and honestly.</p>
+  <p>Loving you doesn’t feel loud. It feels steady. Like something I don’t have to chase something I want to protect.</p>
+  <p>Whatever tomorrow looks like, I’m grateful that you exist, and that I got to feel this for you.</p>
+  <div class="signature">— Always yours 🤍</div>
+</div>
+
+<div id="easter">I knew you’d say yes 💖</div>
+
+<script>
+let clickCount=0;
+function createHeart(){
+  const h=document.createElement("div");
+  h.className="heart";
+  h.textContent="💖";
+  h.style.left=Math.random()*100+"vw";
+  h.onclick=function(){
+    clickCount++;
+    if(clickCount===5){
+      document.getElementById("easter").style.display="block";
+    }
+  }
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),6000);
+}
+setInterval(createHeart,700);
+</script>
+
+<script src="music.js"></script>
+</body>
+</html>
